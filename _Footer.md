@@ -1,0 +1,1 @@
+:\Users\Public\Pictures\Sample Pictures\Desert.jpg![](:\Users\Public\Pictures\Sample Pictures\Desert.jpg)
